@@ -1,10 +1,5 @@
 # 🎬 Netflix Content Analysis | Python & Excel Dashboard
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Data%20Analysis-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Data%20Analysis-blue?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-EDA-150458?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-EDA-150458?style=for-the-badge\&logo=pandas)" />   \<img src="[https://img.shields.io/badge/Excel-Dashboard-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-Dashboard-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" /> \</p>
-
-\<p align="center">   \<b>Exploring Netflix Movies & TV Shows using Python, Data Analysis and Excel Visualization.\</b> \</p>
-
----
 
 ## 📌 Project Overview
 
